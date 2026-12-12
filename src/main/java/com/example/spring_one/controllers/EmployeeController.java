@@ -20,4 +20,11 @@ public class EmployeeController {
 	System.out.println("employee printed successfully for the second time .....");
 		
 	}
+
+	@GetMapping("/")
+	public void printMeassage3() {
+		
+	System.out.println("employee printed successfully for the third time .....");
+		
+	}
 }
