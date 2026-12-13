@@ -8,23 +8,11 @@ public class TempController {
 	
 
 	@GetMapping("/")
-	public void printMeassage() {
+	public void printSingle Method() {
 		
 	System.out.println("employee printed successfully.....");
 		
 	}
 
-	@GetMapping("/")
-	public void printMeassage2() {
-		
-	System.out.println("employee printed successfully for the second time .....");
-		
-	}
-
-	@GetMapping("/")
-	public void printMeassage3() {
-		
-	System.out.println("employee printed successfully for the third time .....");
-		
-	}
+	
 }
